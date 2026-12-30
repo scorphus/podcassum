@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="card-dark.svg?v=162">
-  <img src="card-light.svg?v=162" width="100%" alt="Podcassum stats: episodes summarised per category">
+  <source media="(prefers-color-scheme: dark)" srcset="card-dark.svg?v=163">
+  <img src="card-light.svg?v=163" width="100%" alt="Podcassum stats: episodes summarised per category">
 </picture>
 
 # Podcassum
